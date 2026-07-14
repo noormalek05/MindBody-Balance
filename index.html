@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MindBody Balance</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            MindBody Balance
+        </div>
+
+        <div class="nav-links">
+
+            <a href="#">Home</a>
+
+            <a href="fitness.html">Fitness</a>
+
+            <a href="nutrition.html">Nutrition</a>
+
+            <a href="#">Yoga</a>
+
+            <a href="mental.html">Mental Wellness</a>
+
+           <a href="#">Login</a>
+
+        </div>
+
+    </nav>
+
+    <section class="hero">
+
+    <div class="hero-text">
+
+        <p class="hero-small-text">WELCOME TO MINDBODY BALANCE</p>
+
+        <h1>
+            Balance Your Body.
+            <br>
+            Calm Your Mind.
+        </h1>
+
+        <p class="hero-description">
+            Discover personalized fitness, mindful living, yoga,
+            and wellness guidance designed to help you build a
+            healthier body and a peaceful mind.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#" class="primary-button">
+                Start Your Journey
+            </a>
+
+            <a href="#" class="secondary-button">
+                Explore Wellness
+            </a>
+
+        </div>
+
+    </div>
+<div class="hero-image">
+
+    <div class="wellness-card">
+
+        <div class="body-wellness">
+
+            <p class="card-title">BODY WELLNESS</p>
+
+            <div class="wellness-item">
+                <span>🏋️</span>
+                <p>Fitness</p>
+            </div>
+
+            <div class="wellness-item">
+                <span>🥗</span>
+                <p>Nutrition</p>
+            </div>
+
+            <div class="wellness-item">
+                <span>🧘</span>
+                <p>Yoga</p>
+            </div>
+
+        </div>
+
+        <div class="balance-circle">
+            <span>BODY</span>
+
+            <div class="balance-line"></div>
+
+            <span>MIND</span>
+        </div>
+
+        <div class="mind-wellness">
+
+            <p class="card-title">MIND WELLNESS</p>
+
+            <div class="wellness-item">
+                <span>🧠</span>
+                <p>Mental Health</p>
+            </div>
+
+            <div class="wellness-item">
+                <span>😌</span>
+                <p>Mindfulness</p>
+            </div>
+
+            <div class="wellness-item">
+                <span>🌙</span>
+                <p>Better Sleep</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+<section class="wellness-areas">
+
+    <div class="section-heading">
+
+        <p class="section-small-text">EXPLORE YOUR WELLNESS</p>
+
+        <h2>Everything You Need For A Better You</h2>
+
+        <p class="section-description">
+            Build a stronger body and a peaceful mind with our
+            complete wellness guidance.
+        </p>
+
+    </div>
+
+    <div class="wellness-cards">
+
+        <div class="area-card">
+
+            <div class="area-icon">🏋️</div>
+
+            <h3>Fitness</h3>
+
+            <p>
+                Discover workouts and exercises designed to help
+                you build strength and stay active.
+            </p>
+
+            <a href="#">Explore Fitness →</a>
+
+        </div>
+
+        <div class="area-card">
+
+            <div class="area-icon">🥗</div>
+
+            <h3>Nutrition</h3>
+
+            <p>
+                Learn healthy eating habits and nutrition guidance
+                for a balanced lifestyle.
+            </p>
+
+            <a href="#">Explore Nutrition →</a>
+
+        </div>
+
+        <div class="area-card">
+
+            <div class="area-icon">🧘</div>
+
+            <h3>Yoga</h3>
+
+            <p>
+                Practice yoga and mindful movement to improve
+                flexibility and inner balance.
+            </p>
+
+            <a href="#">Explore Yoga →</a>
+
+        </div>
+
+        <div class="area-card">
+
+            <div class="area-icon">🧠</div>
+
+            <h3>Mental Wellness</h3>
+
+            <p>
+                Reduce stress, improve mindfulness and build a
+                healthier and calmer mind.
+            </p>
+
+            <a href="#">Explore Wellness →</a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="bmi-section">
+
+    <div class="bmi-information">
+
+        <p class="section-small-text">KNOW YOUR BODY</p>
+
+        <h2>Check Your Body Mass Index</h2>
+
+        <p>
+            BMI is a simple measurement that uses your height and
+            weight to help you understand your current weight range.
+        </p>
+
+        <div class="bmi-benefit">
+            <span>✓</span>
+            <p>Understand your current weight range</p>
+        </div>
+
+        <div class="bmi-benefit">
+            <span>✓</span>
+            <p>Track changes in your body</p>
+        </div>
+
+        <div class="bmi-benefit">
+            <span>✓</span>
+            <p>Start your wellness journey with awareness</p>
+        </div>
+
+    </div>
+
+    <div class="bmi-calculator">
+
+        <h3>BMI Calculator</h3>
+
+        <label for="weight">Your Weight (kg)</label>
+
+        <input
+            type="number"
+            id="weight"
+            placeholder="Example: 60"
+        >
+
+        <label for="height">Your Height (cm)</label>
+
+        <input
+            type="number"
+            id="height"
+            placeholder="Example: 170"
+        >
+
+        <button onclick="calculateBMI()">
+            Calculate BMI
+        </button>
+
+        <div class="bmi-result" id="bmiResult">
+
+            <p>Your BMI result will appear here.</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="water-section">
+
+    <div class="water-card">
+
+        <div class="water-icon">
+            💧
+        </div>
+
+        <p class="section-small-text">DAILY HYDRATION</p>
+
+        <h2>Daily Water Tracker</h2>
+
+        <p class="water-description">
+            Staying hydrated helps your body stay active,
+            improves focus and supports overall wellness.
+        </p>
+
+        <div class="water-progress">
+
+            <h3 id="waterCount">0 / 8 Glasses</h3>
+
+            <div class="progress-bar">
+
+                <div
+                    class="progress-fill"
+                    id="waterProgress"
+                ></div>
+
+            </div>
+
+        </div>
+
+        <button
+            class="water-button"
+            onclick="drinkWater()"
+        >
+            + Drink One Glass
+        </button>
+
+        <p
+            class="water-message"
+            id="waterMessage"
+        >
+            Start drinking water to reach your daily goal.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="tip-section">
+
+    <div class="tip-container">
+
+        <div class="tip-left">
+
+            <p class="section-small-text">
+                YOUR DAILY WELLNESS
+            </p>
+
+            <h2>
+                Small Steps Create
+                <br>
+                Big Changes
+            </h2>
+
+            <p>
+                Healthy living does not always require big changes.
+                One small healthy action every day can improve your
+                body and mind.
+            </p>
+
+        </div>
+
+        <div class="tip-card">
+
+            <div class="tip-icon" id="tipIcon">
+                🌿
+            </div>
+
+            <p class="tip-label">
+                TODAY'S WELLNESS TIP
+            </p>
+
+            <h3 id="wellnessTip">
+                Take a 10-minute walk after your meal.
+            </h3>
+
+            <button onclick="showNewTip()">
+                Show Me Another Tip
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+<footer class="footer">
+
+    <h2>MindBody Balance</h2>
+
+    <p>
+        Building a healthier body and a peaceful mind.
+    </p>
+
+    <p>
+        © 2026 MindBody Balance | College Project
+    </p>
+
+</footer>
+<script src="script.js"></script>
+
+</body>
+
+</html>

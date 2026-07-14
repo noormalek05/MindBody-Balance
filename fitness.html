@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Fitness | MindBody Balance</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            MindBody Balance
+        </div>
+
+        <div class="nav-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="fitness.html">Fitness</a>
+
+           <a href="nutrition.html">Nutrition</a>
+
+            <a href="#">Yoga</a>
+
+            <a href="mental.html">Mental Wellness</a>
+
+            <a href="#">Login</a>
+
+        </div>
+
+    </nav>
+
+
+    <section class="fitness-hero">
+
+        <div class="fitness-hero-content">
+
+            <p class="section-small-text">
+                BUILD A STRONGER BODY
+            </p>
+
+            <h1>
+                Move Better.
+                <br>
+                Feel Stronger.
+            </h1>
+
+            <p>
+                Discover simple workouts designed to improve your
+                strength, energy and overall physical wellness.
+            </p>
+
+            <a href="#workouts" class="primary-button">
+                Explore Workouts
+            </a>
+
+        </div>
+
+        <div class="fitness-visual">
+
+            <div class="fitness-circle">
+
+                <span>🏋️</span>
+
+                <h3>YOUR BODY</h3>
+
+                <p>YOUR STRENGTH</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="workout-section" id="workouts">
+
+        <div class="section-heading">
+
+            <p class="section-small-text">
+                CHOOSE YOUR WORKOUT
+            </p>
+
+            <h2>
+                Workouts For Every Fitness Level
+            </h2>
+
+            <p class="section-description">
+                Start where you are and build your strength
+                one workout at a time.
+            </p>
+
+        </div>
+
+
+        <div class="workout-cards">
+
+            <div class="workout-card">
+
+                <div class="workout-icon">
+                    🌱
+                </div>
+
+                <p class="workout-level">
+                    BEGINNER
+                </p>
+
+                <h3>Beginner Workout</h3>
+
+                <p>
+                    A simple full body workout for people who are
+                    starting their fitness journey.
+                </p>
+
+                <div class="workout-info">
+
+                    <span>⏱ 20 Minutes</span>
+
+                    <span>🔥 Easy</span>
+
+                </div>
+
+                <button onclick="showWorkout('beginner')">
+                    View Workout
+                </button>
+
+            </div>
+
+
+            <div class="workout-card">
+
+                <div class="workout-icon">
+                    💪
+                </div>
+
+                <p class="workout-level">
+                    INTERMEDIATE
+                </p>
+
+                <h3>Strength Workout</h3>
+
+                <p>
+                    Build strength and improve your fitness with
+                    a balanced bodyweight workout.
+                </p>
+
+                <div class="workout-info">
+
+                    <span>⏱ 30 Minutes</span>
+
+                    <span>🔥 Medium</span>
+
+                </div>
+
+                <button onclick="showWorkout('intermediate')">
+                    View Workout
+                </button>
+
+            </div>
+
+
+            <div class="workout-card">
+
+                <div class="workout-icon">
+                    🔥
+                </div>
+
+                <p class="workout-level">
+                    ADVANCED
+                </p>
+
+                <h3>Intense Workout</h3>
+
+                <p>
+                    Challenge your body with an intense workout
+                    designed for experienced fitness enthusiasts.
+                </p>
+
+                <div class="workout-info">
+
+                    <span>⏱ 40 Minutes</span>
+
+                    <span>🔥 Hard</span>
+
+                </div>
+
+                <button onclick="showWorkout('advanced')">
+                    View Workout
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="workout-display-section">
+
+        <div
+            class="workout-display"
+            id="workoutDisplay"
+        >
+
+            <div class="workout-display-icon">
+                🏋️
+            </div>
+
+            <h2>Select A Workout</h2>
+
+            <p>
+                Choose your fitness level above to see your
+                complete workout plan.
+            </p>
+
+        </div>
+
+    </section>
+
+<footer class="footer">
+
+    <h2>MindBody Balance</h2>
+
+    <p>
+        Building a healthier body and a peaceful mind.
+    </p>
+
+    <p>
+        © 2026 MindBody Balance | College Project
+    </p>
+
+</footer>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

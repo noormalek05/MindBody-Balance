@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mental Wellness | MindBody Balance</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            MindBody Balance
+        </div>
+
+        <div class="nav-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="fitness.html">Fitness</a>
+
+            <a href="nutrition.html">Nutrition</a>
+
+            <a href="yoga.html">Yoga</a>
+
+            <a href="mental.html">Mental Wellness</a>
+
+           <a href="login.html">Login</a>
+
+        </div>
+
+    </nav>
+
+    <section class="mental-hero">
+
+        <div class="mental-content">
+
+            <p class="section-small-text">
+                TAKE CARE OF YOUR MIND
+            </p>
+
+            <h1>
+                A Healthy Mind
+                <br>
+                Creates A Healthy Life.
+            </h1>
+
+            <p>
+                Reduce stress, improve focus and build positive habits
+                with simple mental wellness activities.
+            </p>
+
+            <a href="#moodTracker" class="primary-button">
+                Check Your Mood
+            </a>
+
+        </div>
+
+        <div class="mental-circle">
+
+            <span>🧠</span>
+
+            <h3>MENTAL WELLNESS</h3>
+
+            <p>PEACE • BALANCE • HAPPINESS</p>
+
+        </div>
+
+    </section>
+
+    <section class="mood-section" id="moodTracker">
+
+        <div class="section-heading">
+
+            <p class="section-small-text">
+                MOOD TRACKER
+            </p>
+
+            <h2>
+                How Are You Feeling Today?
+            </h2>
+
+        </div>
+
+        <div class="mood-buttons">
+
+            <button onclick="setMood('😊 Happy')">😊 Happy</button>
+
+            <button onclick="setMood('😐 Normal')">😐 Normal</button>
+
+            <button onclick="setMood('😔 Sad')">😔 Sad</button>
+
+            <button onclick="setMood('😴 Tired')">😴 Tired</button>
+
+        </div>
+
+        <div class="mood-result">
+
+            <h3 id="moodText">
+                Select your mood above.
+            </h3>
+
+        </div>
+
+    </section>
+    <section class="quote-section">
+
+    <div class="quote-box">
+
+        <h2>Daily Motivation</h2>
+
+        <p id="dailyQuote">
+            Believe in yourself. Small progress every day adds up to big results.
+        </p>
+
+        <button onclick="changeQuote()">
+            New Quote
+        </button>
+
+    </div>
+
+</section>
+
+<section class="meditation-section">
+
+    <div class="meditation-box">
+
+        <h2>Meditation Timer</h2>
+
+        <h1 id="timerDisplay">30</h1>
+
+        <button onclick="startMeditation()">
+            Start 30 Second Meditation
+        </button>
+
+    </div>
+
+</section>
+
+<section class="stress-section">
+
+    <div class="section-heading">
+
+        <p class="section-small-text">
+            STRESS RELIEF
+        </p>
+
+        <h2>Quick Ways To Relax</h2>
+
+    </div>
+
+    <div class="stress-cards">
+
+        <div class="stress-card">
+            🌿
+            <h3>Deep Breathing</h3>
+            <p>Take 10 slow deep breaths.</p>
+        </div>
+
+        <div class="stress-card">
+            🚶
+            <h3>Short Walk</h3>
+            <p>Walk for 10 minutes outdoors.</p>
+        </div>
+
+        <div class="stress-card">
+            🎵
+            <h3>Music</h3>
+            <p>Listen to calm instrumental music.</p>
+        </div>
+
+        <div class="stress-card">
+            😴
+            <h3>Sleep</h3>
+            <p>Maintain a healthy sleep schedule.</p>
+        </div>
+
+    </div>
+
+</section>
+<footer class="footer">
+
+    <h2>MindBody Balance</h2>
+
+    <p>
+        Building a healthier body and a peaceful mind.
+    </p>
+
+    <p>
+        © 2026 MindBody Balance | College Project
+    </p>
+
+</footer>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
